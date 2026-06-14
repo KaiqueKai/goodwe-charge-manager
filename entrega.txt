@@ -1,0 +1,15 @@
+Nome completo e RM de todos os integrantes:
+
+- André Debiazzi — RM 569068
+- Kaique da Silva — RM 572718
+- Vinicius Cristal — RM 572049
+- Lucas Barros - RM 571528
+- Renan Eskildssen RM 571097
+
+Modalidade: Trio
+
+Link do repositório GitHub:
+https://github.com/KaiqueKai/goodwe-charge-manager
+
+Link do Vídeo prático:
+https://www.youtube.com/watch?v=VHQ4t_U-86s
